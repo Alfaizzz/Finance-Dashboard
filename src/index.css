@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --primary: 16 185 129;      /* emerald-500 */
+  --danger: 244 63 94;        /* rose-500 */
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Enable class-based dark mode (required for Tailwind v4) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Default to Light Mode (bright backgrounds) */
+html {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+/* Smooth theme transitions */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
